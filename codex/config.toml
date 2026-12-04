@@ -1,0 +1,8 @@
+# Add to ~/.codex/config.toml (or .codex/config.toml in a trusted project)
+[mcp_servers.specstream]
+url = "https://api.specstream.ai/mcp"
+bearer_token_env_var = "SPECSTREAM_API_KEY"
+
+# Ask before any paid list run starts
+[mcp_servers.specstream.tools.authorize_capacity_work]
+approval_mode = "prompt"
